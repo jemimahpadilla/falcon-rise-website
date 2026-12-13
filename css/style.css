@@ -667,3 +667,46 @@ textarea.field{height:146px;padding:14px 15px;resize:vertical}
 
 .testimonials .dots{left:50%;transform:translateX(-50%)}
 .hero>.hero-band{display:none}
+
+/* ===== Mobile revision (Dec 13) ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.br-m{display:none}
+@media (max-width:640px){
+  .br-d{display:none}.br-m{display:inline}
+  /* Hero, following the Figma phone layout */
+  .hero{min-height:0;padding:118px 0 104px}
+  .hero .wrap{flex-direction:column;align-items:center;gap:0;padding:0 24px;text-align:center}
+  .hero-collage{order:1;width:100%;max-width:330px;height:auto;margin:0 auto 52px}
+  .hero-copy{order:2;width:100%;max-width:340px;margin:0 auto;text-align:center}
+  .hero-copy h1{font-size:clamp(21px,6.6vw,27px);line-height:1.2;letter-spacing:2px}
+  .hero-copy p{width:auto;margin:18px auto 0;font-size:16px;line-height:23px}
+  .hero-copy .btn{margin-top:36px}
+  .certs{order:3;position:static;justify-content:center;align-items:center;flex-wrap:nowrap;gap:24px;margin:52px auto 0;height:auto;width:100%}
+  .certs img:nth-child(n){height:32px;width:auto;margin:0}
+  .certs img:nth-child(2){height:37px}
+  .hero-stripes{left:38%;right:0;top:auto;bottom:30px;height:22px}
+  /* Smaller slanted squares everywhere on phones */
+  .stripes-svg{height:22px;width:auto}
+  .hero-stripes,.cta-stripes,.stripe{height:22px}
+  .cta-stripes .stripes-svg{left:-30px}
+  /* Smaller call-to-action buttons */
+  .btn-lg{width:auto;min-width:210px;max-width:none;height:52px;padding:0 34px;font-size:17px}
+  .btn{font-size:16px}
+  /* Office hours: time sits under the day */
+  .hours{padding:22px 20px}
+  .hours div{display:block;padding:8px 0;line-height:24px}
+  .hours div+div{border-top:1px solid rgba(255,255,255,.08)}
+  .hours span,.hours b{display:block}
+  .hours b{margin-top:2px}
+  /* FAQ: room between question and arrow */
+  .faq-item summary{gap:20px;padding:18px 22px 18px 24px}
+  .faq-item summary span{max-width:none;flex:1}
+  /* Testimonials: stars under the name so they never overlap */
+  .t-body{padding:20px 16px 22px}
+  .t-body .name{position:static;display:block;margin-top:16px}
+  .stars{position:static;display:flex;gap:4px;margin-top:8px}
+  /* FAQ page CTA: smaller stripes behind the client and worker */
+  .cta-faq .cta-photo{position:relative;z-index:3}
+  .cta-faq .cta-stripes.bottom{z-index:1;bottom:96px}
+  .cta-faq .cta-stripes.bottom .stripes-svg{left:-10px}
+}
