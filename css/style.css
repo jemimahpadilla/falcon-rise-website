@@ -664,3 +664,6 @@ textarea.field{height:146px;padding:14px 15px;resize:vertical}
   .legal-sec h2{font-size:23px;line-height:29px}
   .legal-sec p,.legal-sec li{font-size:16px;line-height:26px}
 }
+
+.testimonials .dots{left:50%;transform:translateX(-50%)}
+.hero>.hero-band{display:none}
