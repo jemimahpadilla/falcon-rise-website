@@ -666,7 +666,7 @@ textarea.field{height:146px;padding:14px 15px;resize:vertical}
 }
 
 .testimonials .dots{left:50%;transform:translateX(-50%)}
-.hero>.hero-band{display:none}
+/* hero band restored */
 
 /* ===== Mobile revision (Dec 13) ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -755,3 +755,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .nav.open .nav-close{right:230px}
 }
 @media (min-width:641px) and (max-width:1100px){.nav.open .nav-logo{width:307px}}
+
+/* Services cards on phones: smaller text, more side room */
+@media (max-width:640px){
+  .svc-card{height:auto;min-height:500px;padding:52px 28px 48px}
+  .svc-card img{width:84px;height:84px}
+  .svc-card h3{margin-top:32px;font-size:26px;line-height:32px;min-height:64px}
+  .svc-card p{margin-top:24px;font-size:16px;line-height:24px}
+  /* Dark angled band under the hero's slanted squares */
+  .hero>.hero-band{display:block;left:28%;right:0;width:auto;height:70px;clip-path:polygon(44px 0,100% 0,100% 100%,0 100%)}
+}
+@media (max-width:640px){.hero-stripes{bottom:24px}.svc-card{min-height:440px}}
