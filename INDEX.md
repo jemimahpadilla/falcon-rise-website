@@ -19,7 +19,9 @@ Plain HTML, CSS and JavaScript. No build step or framework. Upload the whole fol
 | `services.html` | Services | Hero · 4 service rows with checklists · Our Process (4 steps) · Ready to Start Building? |
 | `projects.html` | Projects | Hero · Filterable project grid (All, Residential, Commercial, Industrial) · Have a Project in Mind? |
 | `faq.html` | FAQ | Hero · Questions in 3 categories (expandable) · Still Have Questions? |
-| `contact.html` | Contact | Hero · Start Your Next Project · Contact boxes · Opening hours · Map · Get Free Quote form |
+| `contact.html` | Contact | Hero · Start Your Next Project · Contact boxes · Opening hours · Get Free Quote form · Full-width map |
+| `privacy.html` | Privacy Policy | Hero · Contents list · 11 sections (sample policy) |
+| `terms.html` | Terms and Conditions | Hero · Contents list · 12 sections (sample terms) |
 
 All pages share the same header (logo, navigation, Get Quote button) and footer (newsletter, contact icons, navigation, socials).
 
@@ -33,6 +35,8 @@ All pages share the same header (logo, navigation, Get Quote button) and footer 
 ├── projects.html       Projects
 ├── faq.html            FAQ
 ├── contact.html        Contact
+├── privacy.html        Privacy Policy
+├── terms.html          Terms and Conditions
 ├── INDEX.md            This file
 ├── css/
 │   └── style.css       All styles, including responsive rules at the end
@@ -62,7 +66,7 @@ All pages share the same header (logo, navigation, Get Quote button) and footer 
 | `about-worker.jpg` | About Us card |
 | `why-bg.jpg` | Why Choose Us background |
 | `project-building.jpg` | What We're Building video poster |
-| `building-timelapse.mp4` | What We're Building video (steel frame to finished building, 16s) |
+| `building-timelapse.mp4` | What We're Building video: one tower from blueprint to structure to finished building (13s) |
 | `client-1.png` to `client-4.png`, `client-5.jpg` to `client-8.jpg` | Testimonial photos (8 clients) |
 | `getquote-workers.png` | Get Quote engineers cutout |
 | `cta-bg.jpg` | Get Quote background |
@@ -94,6 +98,6 @@ All pages share the same header (logo, navigation, Get Quote button) and footer 
 - [ ] Replace sample content: team names and roles, project names, extra FAQ answers, opening hours
 - [ ] Replace the drawn map on the Contact page with a real map embed if your host allows it
 - [ ] Add the real social media links in the footer (currently `#`)
-- [ ] Add Privacy Policy and Terms and Conditions pages (footer links are currently `#`)
+- [ ] Have a lawyer review the sample Privacy Policy and Terms and Conditions
 - [ ] Confirm the phone number, email and address
 - [ ] Add a favicon
