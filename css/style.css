@@ -635,35 +635,32 @@ textarea.field{height:146px;padding:14px 15px;resize:vertical}
 
 .faq .faq-item summary{font-weight:700}
 
-/* ===== Home page fixes ===== */
-/* Service cards grow with their text instead of cutting it off */
-.svc-card{height:auto;min-height:566px;padding-bottom:56px}
-.cards{align-items:stretch}
-
-/* FAQ: keep the arrow clear of the question text */
-.faq-item summary{gap:18px}
-
+/* Legal pages (Privacy Policy, Terms and Conditions) */
+.legal-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:72px;align-items:start}
+.legal-toc{position:sticky;top:40px;background:#232323;padding:28px 28px 30px;border-left:6px solid var(--orange)}
+.legal-date{font-size:14px;color:#bdbdbd}
+.legal-toc h3{margin-top:18px;font-size:16px;letter-spacing:1.5px;text-transform:uppercase}
+.legal-toc ol{margin:14px 0 0 18px;display:grid;gap:9px;font-size:15px;line-height:20px;color:#dcdcdc}
+.legal-toc a:hover{color:var(--accent)}
+.legal-body{max-width:760px}
+.legal-sec{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1);scroll-margin-top:24px}
+.legal-sec:last-child{border-bottom:0;margin-bottom:0}
+.legal-sec h2{font-weight:700;font-size:28px;line-height:34px;color:var(--white)}
+.legal-sec h2::before{content:"";display:inline-block;width:14px;height:14px;background:var(--orange);transform:skewX(-35deg);margin-right:14px;vertical-align:2px}
+.legal-sec p,.legal-sec li{font-size:17px;line-height:28px;color:#e2e2e2}
+.legal-sec p{margin-top:14px}
+.legal-sec ul{margin:14px 0 0 22px;display:grid;gap:8px}
+.legal-sec li::marker{color:var(--accent)}
+.legal-sec a{color:var(--accent)}
+.legal-contact{margin-top:18px;background:var(--orange);padding:24px 28px;font-size:17px;line-height:28px}
+.legal-contact a{color:var(--white);text-decoration:underline}
 @media (max-width:1100px){
-  .svc-card{min-height:0}
-  /* About photo: keep the worker's face in frame */
-  .about-card>img{object-position:center 22%}
-  /* Stats: side margins so the boxes don't touch the screen edges */
-  .stats-row{padding:0 6vw}
-  /* Testimonials: less empty space above the cards */
-  .t-viewport{margin-top:72px}
-}
-@media (min-width:641px) and (max-width:1100px){
-  /* Certification logos were pushed below the hero and hidden */
-  .certs{position:static;order:3;margin-top:8px}
+  .legal-grid{grid-template-columns:1fr;gap:40px}
+  .legal-toc{position:static}
+  .legal-toc ol{grid-template-columns:1fr 1fr;column-gap:24px}
 }
 @media (max-width:640px){
-  /* Certification logos on one row */
-  .certs{flex-wrap:nowrap;gap:0 18px;justify-content:space-between;width:100%}
-  .certs img:nth-child(n){height:34px;width:auto;max-width:31%;object-fit:contain;margin-left:0}
-  .faq h2{line-height:38px}
-  .faq-item summary{padding:16px 20px 16px 22px;min-height:76px}
-  .stats-row{padding:0 5vw}
-  .t-viewport{margin-top:56px}
-  .f-social .ics{margin-left:0}
-  .svc-card{padding-bottom:48px}
+  .legal-toc ol{grid-template-columns:1fr}
+  .legal-sec h2{font-size:23px;line-height:29px}
+  .legal-sec p,.legal-sec li{font-size:16px;line-height:26px}
 }
