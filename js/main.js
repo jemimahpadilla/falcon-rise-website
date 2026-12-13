@@ -4,10 +4,17 @@
   var nav = document.getElementById('nav');
   var toggle = document.querySelector('.menu-toggle');
   if (toggle && nav) {
-    toggle.addEventListener('click', function () { nav.classList.add('open'); });
+    var setMenu = function (open) {
+      nav.classList.toggle('open', open);
+      document.documentElement.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    toggle.addEventListener('click', function () { setMenu(true); });
     nav.addEventListener('click', function (e) {
-      if (e.target.classList.contains('nav-close') || e.target.tagName === 'A') nav.classList.remove('open');
+      if (e.target.closest('.nav-close') || e.target.closest('a')) setMenu(false);
     });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1100) setMenu(false); });
   }
 
   // Sliders: services cards (one card per step) and testimonial pages
